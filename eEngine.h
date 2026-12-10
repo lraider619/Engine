@@ -1,0 +1,11 @@
+#pragma once
+#include "eTypes.h"
+#include "eDebug.h"
+#include "ePrint.h"
+#include "eMemory.h"
+#include "eString.h"
+#include "eHeap.h"
+#include "eIO.h"
+#include "eInput.h"
+#include "eAudio.h"
+#include "eGraphics.h"
